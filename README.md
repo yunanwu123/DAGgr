@@ -7,7 +7,8 @@ This folder contains the code for the simulation study in Section 6 of the paper
 | File | Description |
 |---|---|
 | `DAGgr.R` | Implementation of DAGgr (weighting, aggregation, pruning), the simulation driver, and the evaluation metrics |
-| `data/sachs.data.txt.gz` | Protein-signaling data of Sachs et al. (2005) analyzed in Section 7 |
+| `data/sachs.data.txt.gz` | Protein-signaling data of Sachs et al. (2005) analyzed in Section 6 |
+| `data/simulation_results.zip` | Saved simulation results in Section 5 |
 
 ## Requirements
 
