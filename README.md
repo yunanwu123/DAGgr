@@ -84,7 +84,7 @@ X <- log(as.matrix(sachs))
 
 ## Saved simulation results
 
-`simulation_results.zip` contains one R data file per simulation setting. Each file can be read with `load()`.
+`simulation_results` folder contains one R data file per simulation setting. Each file can be read with `load()`.
 
 | Files | Results |
 |---|---|
